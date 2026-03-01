@@ -1,1 +1,16 @@
 <!-- Welcome-->
+
+<PANELGROUP id="PANEL_UNKNOWN" source="DEFAULT,SOURCE">
+<SYMBOLBUILDER>
+  function(type, source, sArray)
+  {
+  var indexValue = sArray[0];
+  return "DB(" + source + "," + indexValue + ")";
+  }
+</SYMBOLBUILDER>
+<LIST name="EXPRESSION" label="EXPRESSION">
+  <ATTR label="Dummy" tag="Dummy"/>
+</LIST>
+</PANELGROUP>
+
+<LEAF id="PANEL_UNKNOWN" label="Panel" source="DEFAULT,SOURCE" users="All" url="/DataQuery/dqmodular/app/index.nocache.html?env=prod&panelId=PANEL_UNKNOWN&type=dqmodularpanel"/>
